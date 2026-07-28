@@ -1,0 +1,22 @@
+# Ambientes Virtuais (Nunca suba isso!)
+opencv-env/
+venv/
+env/
+
+# Arquivos temporários do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Arquivos de mídia e testes pesados (Comum no OpenCV)
+*.mp4
+*.avi
+*.jpg
+*.jpeg
+*.png
+# (Dica: Se quiser subir alguma imagem de exemplo específica, 
+# você pode forçar a adição dela depois, mas por padrão é bom ignorar o grosso)
+
+# Configurações de Editores de Código
+.vscode/
+.idea/
